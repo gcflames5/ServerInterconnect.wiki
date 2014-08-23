@@ -37,8 +37,10 @@ public class UserAuthenticator implements Authenticator {
 }
 ```
 
-Before we create the ```AuthenticatedTcpServerManager```, we have to create a ```ServerSocket```. To create a encrypted ```SSLServerSocket``` with default settings, use 
-```TcpSocketFactory.generateServerSocket(port);```
+Before we create the ```AuthenticatedTcpServerManager```, we have to create a ```ServerSocket```. To create a encrypted ```SSLServerSocket``` with default settings, use
+
+``` TcpSocketFactory.generateServerSocket(port); ```
+
 otherwise, you can create your own.
 
 Now we can create our ```AuthenticatedTcpServerManager```. The ```AuthenticatedTcpServerManager``` contructor takes a ```ServerSocket```, instance of your ```Authenticator```, the class of your ```AuthenticationPacket``` and a boolean (true = start listening, false = wait for ```startConnManager()``` call)
