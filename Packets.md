@@ -26,7 +26,7 @@ class NewPacket extends Packet{
     public void writePacketContent(DataOutputStream output) throws IOException {
         Packet.writeString(testString, output);     
     }
-
-    //remember to read/write in the same order!
 }
 ```
+
+***Remember to read and write in the same order!***
