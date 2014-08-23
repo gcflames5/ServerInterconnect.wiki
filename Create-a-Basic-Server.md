@@ -5,9 +5,11 @@ A ```ServerManager``` takes a Socket and will automatically handle incoming conn
 If you don't care about your packets being encrypted, you can simply pass in a regular java ```ServerSocket``` and start your server:
 
 ```java
-int port = 1337; //First, select the port that you want to listen o
+//First, select the port that you want to listen o
+int port = 1337; 
 
-ServerSocket socket = ServerSocket(port); //Next create a ServerSocket on that port
+ //Next create a ServerSocket on that port
+ServerSocket socket = ServerSocket(port);
 
 //Create a new Server Manager with the socket and start listening
 TcpServerManager manager = new TcpServerManager(socket);
