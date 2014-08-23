@@ -1,6 +1,6 @@
 Creating an authenticated client is almost identical to creating a basic one. The only difference is that you must pass in an ```AuthenticationPacket``` to the ```initialize()``` method.
 
-For information on creating an ```Authentication``` packet, click [here](www.google.com)
+For information on creating an ```Authentication``` packet, see the [Authentication Server Wiki Page](https://github.com/gcflames5/ServerInterconnect/wiki/Create-an-Authenticated-Server)
 
 ```java
 String address = "127.0.0.1";
