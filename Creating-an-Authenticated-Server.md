@@ -4,8 +4,7 @@ The ```AuthenticationPacket``` contains the necessary credentials in order for a
 
 The first thing we need to do is create an extension of ```AuthenticationPacket```. In this example, I will be authenticating user by a username and password:
 
-```java
-public class UserAuthenticationPacket extends AuthenticationPacket {
+```public class UserAuthenticationPacket extends AuthenticationPacket {
 
     //If you choose not to use the encrypted socket I recommend that
     //you use some method of encryption in this packet
