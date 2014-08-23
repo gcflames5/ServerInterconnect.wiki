@@ -1,5 +1,6 @@
 Creating an authenticated client is almost identical to creating a basic one. The only difference is that you must pass in an ```AuthenticationPacket``` to the ```initialize()``` method.
 
+For information on creating an ```Authentication``` packet, click [here](www.google.com)
 
 ```java
 String address = "127.0.0.1";
