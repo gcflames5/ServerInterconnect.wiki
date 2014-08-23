@@ -7,6 +7,8 @@ The first thing we need to do is create an extension of ```AuthenticationPacket`
 ```java
 public class UserAuthenticationPacket extends AuthenticationPacket {
 
+    //If you choose not to use the encrypted socket I recommend that
+    //you use some method of encryption in this packet
     private String username, password;
 
     public UserAuthenticationPacket() {} //necessary for all packets
