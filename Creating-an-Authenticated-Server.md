@@ -2,7 +2,7 @@ Creating an authenticated server is a bit more complicated than making a basic s
 
 The ```AuthenticationPacket``` contains the necessary credentials in order for a client to successfully authenticated and the ```Authenticator``` takes the credentials given by an ```AuthenticationPacket``` and determines whether or not to authorize the connection.
 
-The first thing we need to do is create an extension of ```AuthenticationPacket```. In this example, I will be authenticating user by a username and password.
+The first thing we need to do is create an extension of ```AuthenticationPacket```. In this example, I will be authenticating user by a username and password:
 
 ```java
 public class UserAuthenticationPacket extends AuthenticationPacket {
@@ -21,6 +21,18 @@ public class UserAuthenticationPacket extends AuthenticationPacket {
     public String getUsername(){ return username; }
 
     public String getPassword(){ return password; }
+
+}
+```
+
+Next we have to build an ```Authenticator``` that takes in an ```AuthenticationPacket``` and determines whether or not it is valid:
+
+```java
+public class UserAuthenticator implements Authenticator {
+    
+    public boolean authenticate(AuthenticationPacket authenticationPacket) {
+         //Code that could ping a website, check a database, etc.
+    }
 
 }
 ```
