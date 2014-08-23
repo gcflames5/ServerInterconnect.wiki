@@ -1,0 +1,10 @@
+Creating an authenticated client is almost identical to creating a basic one. The only difference is that you must pass in an ```AuthenticationPacket``` to the ```initialize()``` method.
+
+
+```java
+String address = "127.0.0.1";
+int port = 1337;
+AuthenticatedTcpClientManager manager = new AuthenticatedTcpClientManager(address, port);
+try { manager.initialize(new UserAuthenticationPacket("ExampleUsername", "ExamplePassword")); }
+catch (IOException e) { e.printStackTrace(); }
+```
