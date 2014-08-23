@@ -15,7 +15,7 @@ ServerSocket socket = ServerSocket(port);
 TcpServerManager manager = new TcpServerManager(socket);
 ```
 
-If you want all your packets to be encrypted using an SSL connection, simple swap out the ServerSocket for an encrypted one:
+If you want all your packets to be encrypted using an SSL connection, simple swap out the ```ServerSocket``` for an encrypted one:
 
 ```java
 //First, select the port that you want to listen o
