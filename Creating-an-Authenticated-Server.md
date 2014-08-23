@@ -1,0 +1,24 @@
+Creating an authenticated server is a bit more complicated than making a basic server because you need to specify an ```AuthenticationPacket``` and an ```Authenticator```. 
+
+The ```AuthenticationPacket``` contains the necessary credentials in order for a client to successfully authenticated and the ```Authenticator``` takes the credentials given by an ```AuthenticationPacket``` and determines whether or not to authorize the connection.
+
+The first thing we need to do is create an extension of ```AuthenticationPacket```. In this example, I will be authenticating user by a username and password.
+
+```java
+public class UserAuthenticationPacket extends AuthenticationPacket {
+
+    private String username, password;
+
+    public UserAuthenticationPacket() {} //necessary for all packets
+
+    public UserAuthenticationPacket(String username, String password){
+        this.username = username;
+        this.password = password;
+    }
+
+    public String getUsername(){ return username; }
+
+    public String getPassword(){ return this.password; }
+
+}
+```
