@@ -1,0 +1,1 @@
+Creating a basic, unauthenticated server is very easy with serverinterconnect. Simply create a new instance of a ```ServerManager``` and initialize it.
