@@ -15,3 +15,15 @@ ServerSocket socket = ServerSocket(port);
 TcpServerManager manager = new TcpServerManager(socket);
 ```
 
+If you want all your packets to be encrypted using an SSL connection, simple swap out the ServerSocket for an encrypted one:
+
+```java
+//First, select the port that you want to listen o
+int port = 1337;
+
+//Use the static generateServerSocket(int) from TcpSocketFactory to automatically generate an SSLServerSocket with default settings. If you would like to use a different encryption, you can use your own socket 
+SSLServerSocket socket = TcpSocketFactory.generateServerSocket(port);
+
+//Create a new Server Manager with the socket
+TcpServerManager manager = new TcpServerManager(socket);
+```
