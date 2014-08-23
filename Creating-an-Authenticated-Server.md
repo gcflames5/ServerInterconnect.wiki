@@ -36,3 +36,5 @@ public class UserAuthenticator implements Authenticator {
 
 }
 ```
+
+Now we can create our ```AuthenticatedTcpServerManager```:
