@@ -18,7 +18,7 @@ public class UserAuthenticationPacket extends AuthenticationPacket {
 
     public String getUsername(){ return username; }
 
-    public String getPassword(){ return this.password; }
+    public String getPassword(){ return password; }
 
 }
 ```
