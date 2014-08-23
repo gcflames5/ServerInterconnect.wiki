@@ -4,7 +4,8 @@ The ```AuthenticationPacket``` contains the necessary credentials in order for a
 
 The first thing we need to do is create an extension of ```AuthenticationPacket```. In this example, I will be authenticating user by a username and password:
 
-```public class UserAuthenticationPacket extends AuthenticationPacket {
+```java
+public class UserAuthenticationPacket extends AuthenticationPacket {
 
     //If you choose not to use the encrypted socket I recommend that
     //you use some method of encryption in this packet
@@ -37,7 +38,7 @@ public class UserAuthenticator implements Authenticator {
 ```
 
 Before we create the ```AuthenticatedTcpServerManager```, we have to create a ```ServerSocket```. To create a encrypted ```SSLServerSocket``` with default settings, use 
-```java TcpSocketFactory.generateServerSocket(port);```
+```TcpSocketFactory.generateServerSocket(port);```
 otherwise, you can create your own.
 
 Now we can create our ```AuthenticatedTcpServerManager```. The ```AuthenticatedTcpServerManager``` contructor takes a ```ServerSocket```, instance of your ```Authenticator```, the class of your ```AuthenticationPacket``` and a boolean (true = start listening, false = wait for ```startConnManager()``` call)
