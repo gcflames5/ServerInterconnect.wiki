@@ -16,6 +16,6 @@ mesh.initialize();
 
 To send packets, call the ```broadcast()``` method:
 
-``java
+```java
 mesh.getManager().broadcast(new JsonMessagePacket("Hey guys! Its me!"));
 ```
