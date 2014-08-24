@@ -5,7 +5,7 @@ For information on creating an ```Authentication``` packet, see the [Authenticat
 ```java
 String address = "127.0.0.1";
 int port = 1337;
-AuthenticatedTcpClientManager manager = new AuthenticatedTcpClientManager(address, port);
-try { manager.initialize(new UserAuthenticationPacket("ExampleUsername", "ExamplePassword")); }
+AuthenticatedTcpClientManager manager = new AuthenticatedTcpClientManager(address, port, new UserAuthenticationPacket("ExampleUsername", "ExamplePassword"));
+try { manager.initialize(); }
 catch (IOException e) { e.printStackTrace(); }
 ```
