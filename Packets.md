@@ -8,7 +8,7 @@ Packet Requirements:
 - A ```writePacketContent(DataOutputStream output)``` method that writes instance variables to a ```DataOutputStream```
 
 ```java
-class NewPacket extends Packet{
+public class NewPacket extends Packet{
     private String testString;
 
     public NewPacket(){} //MUST be present
