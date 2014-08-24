@@ -1,4 +1,4 @@
-[Basic Client](https://github.com/gcflames5/ServerInterconnect/wiki/Basic-Client)
+[Basic Client](https://github.com/gcflames5/ServerInterconnect/wiki/Basic-Client)\n
 [Basic Server](https://github.com/gcflames5/ServerInterconnect/wiki/Basic-Server)
 
 --------
