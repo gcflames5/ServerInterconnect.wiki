@@ -1,4 +1,4 @@
-Creating an authenticated client is almost identical to creating a basic one. The only difference is that you must pass in an ```AuthenticationPacket``` to the ```initialize()``` method.
+Creating an authenticated client is almost identical to creating a basic one. The only difference is that you must pass in an ```AuthenticationPacket``` to the constructor.
 
 For information on creating an ```Authentication``` packet, see the [Authenticated Server Wiki Page](https://github.com/gcflames5/ServerInterconnect/wiki/Create-an-Authenticated-Server)
 
