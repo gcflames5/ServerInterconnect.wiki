@@ -6,3 +6,8 @@
 [Authenticated Client](https://github.com/gcflames5/ServerInterconnect/wiki/Authenticated-Client)<br>
 [Authenticated Client](https://github.com/gcflames5/ServerInterconnect/wiki/Authenticated-Server)
 
+
+**Packets**<br><br>
+[Creating Packets](https://github.com/gcflames5/ServerInterconnect/wiki/Packets)<br>
+[Listening for Packets](https://github.com/gcflames5/ServerInterconnect/wiki/Listening-for-Packets)
+
