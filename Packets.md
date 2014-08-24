@@ -1,5 +1,18 @@
 ServerInterconnect supports 2 types of Packets, a default ```Packet``` and a ```JsonPacket```. These 2 packets are identical except in the way that they are serialized. A ```Packet``` requires the implementing class to specify read and write methods that read/write all relevant information to and from a data stream. A ```JsonPacket``` uses the [GSON Library](https://code.google.com/p/google-gson/) to serialize all the fields  contained in the packet class into JSON.
 
+-----
+
+**Important!**
+All packets must be registered when the application starts!
+
+To register a packet:
+
+```java
+PacketRegistry.registerPacket(MyPacket.class);
+```
+
+-----
+
 **Creating a regular packet:**
 
 Packet Requirements:
@@ -54,14 +67,3 @@ public class JsonMessagePacket extends JsonPacket {
 }
 ```
 The JSON packet handles all the serialization for you so you don't have to worry about it!
-
------
-
-**Important!**
-All packets must be registered when the application starts!
-
-To register a packet:
-
-```java
-PacketRegistry.registerPacket(MyPacket.class);
-```
