@@ -11,3 +11,6 @@
 [Listening for Packets](https://github.com/gcflames5/ServerInterconnect/wiki/Listening-for-Packets)<br>
 [Automatic Handlers](https://github.com/gcflames5/ServerInterconnect/wiki/Automatic-Packet-Handlers)<br>
 [Response Handlers](https://github.com/gcflames5/ServerInterconnect/wiki/Packet-Responses)
+
+**UPnP**<br>
+[Port Forwarding](https://github.com/gcflames5/ServerInterconnect/wiki/Using-UPnP)
