@@ -23,11 +23,10 @@ Please check that the `<version>1.0.9</version>` is at the latest version of Nja
 ```
 <dependencies>
     ...
-    <!-- custom menu framework, available here: https://github.com/gcflames5/menu-framework -->
-    <dependency>
+   <dependency>
         <groupId>net.njay</groupId>
-        <artifactId>menu-framework</artifactId>
-        <version>1.0.9</version>
+        <artifactId>ServerInterconnect</artifactId>
+        <version>x.x.x</version> <!-- Replace with desired version -->
     </dependency>
     ...
 </dependencies>
