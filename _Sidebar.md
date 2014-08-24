@@ -9,5 +9,5 @@
 **Packets**<br>
 [Creating Packets](https://github.com/gcflames5/ServerInterconnect/wiki/Packets)<br>
 [Listening for Packets](https://github.com/gcflames5/ServerInterconnect/wiki/Listening-for-Packets)<br>
-[Auto Packet Handlers](https://github.com/gcflames5/ServerInterconnect/wiki/Automatic-Packet-Handlers)<br>
-[Packet Response Handlers](https://github.com/gcflames5/ServerInterconnect/wiki/Packet-Responses)
+[Automatic Handlers](https://github.com/gcflames5/ServerInterconnect/wiki/Automatic-Packet-Handlers)<br>
+[Response Handlers](https://github.com/gcflames5/ServerInterconnect/wiki/Packet-Responses)
