@@ -6,7 +6,7 @@ Here's an example that sends back a ```JsonMessagePacket``` as a response to any
 ResponseUtil.getDefaultResponder().respondTo(JsonMessagePacket.class, new Response() {
             @Override
             public void run() {
-                event.getConnection().sendPacket(new JsonMessagePacket("Thanks for the message!").setResponse(packet);
+                event.getConnection().sendPacket(new JsonMessagePacket("Thanks for the message!").setResponse(packet));
             }
 });
 ```
