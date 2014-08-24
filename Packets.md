@@ -30,3 +30,5 @@ class NewPacket extends Packet{
 ```
 
 *Remember to read and write in the same order!*
+
+**Creating a ```JsonPacket```**
