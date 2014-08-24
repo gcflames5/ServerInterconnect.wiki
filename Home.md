@@ -3,8 +3,8 @@ Welcome to the ServerInterconnect wiki!
 
 ServerInterconnect is a lightweight java library to handle various types of networking structures. Don't worry about the packet I/O and worry more about the more important details of your project!
 
-How to include this library as a maven repository:
-----------------------
+**How to include this library as a maven repository:**
+
 The following XML is for you to add to your pom.xml, it is needed for Maven to find the dependency.
 
 ```xml
