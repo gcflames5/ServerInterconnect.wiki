@@ -1,6 +1,6 @@
 ServerInterconnect supports 2 types of Packets, a default ```Packet``` and a ```JsonPacket```. These 2 packets are identical except in the way that they are serialized. A ```Packet``` requires the implementing class to specify read and write methods that read/write all relevant information to and from a data stream. A ```JsonPacket``` uses the [GSON Library](https://code.google.com/p/google-gson/) to serialize all the fields  contained in the packet class into JSON.
 
-Creating a regular packet:
+**Creating a regular packet:**
 
 Packet Requirements:
 - A default constructor that is public and takes no args
