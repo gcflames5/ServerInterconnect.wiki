@@ -10,4 +10,4 @@ ResponseUtil.getDefaultResponder().respondTo(JsonMessagePacket.class, new Respon
             }
 });
 ```
-You're probably wondering where the ```event``` and ```packet``` variables came from. These variables are part of the Response class and are automatically populated for you. ```event``` is an instance of ```PacketRecievedEvent``` that accompanied the packet and ```packet``` is an instance of the packet itself.
+The ```packet``` and ```event``` variables are set for you in ```Response``` automagically.
