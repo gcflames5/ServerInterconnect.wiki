@@ -12,4 +12,4 @@ ResponseUtil.getDefaultResponder().onResponse(sentPacket, new Response() {
 });
 ```
 
-The ```packet``` and ```event``` variables are set for you in ```Response``` automatically.
+The ```packet``` and ```event``` variables are set for you in ```Response``` automagically.
