@@ -54,3 +54,12 @@ public class JsonMessagePacket extends JsonPacket {
 }
 ```
 The JSON packet handles all the serialization for you so you don't have to worry about it!
+
+**Important!**
+All packets must be registered when the application starts!
+
+To register a packet:
+
+```java
+PacketRegistry.registerPacket(MyPacket.class);
+```
