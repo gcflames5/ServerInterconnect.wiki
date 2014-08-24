@@ -32,7 +32,7 @@ class NewPacket extends Packet{
 *Remember to read and write in the same order!*
 
 
-**Creating a JSON packet**
+**Creating a JSON packet:**
 
 JSON Packet Requirements:
 - A default constructor that is public and takes no args
