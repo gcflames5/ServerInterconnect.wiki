@@ -42,7 +42,7 @@ public class JsonMessagePacket extends JsonPacket {
 
     private String message;
 
-    public JsonMessagePacket() {}
+    public JsonMessagePacket() {} //MUST be present
 
     public JsonMessagePacket(String message) {
         this.message = message;
