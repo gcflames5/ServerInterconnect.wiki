@@ -18,8 +18,6 @@ The following XML is for you to add to your pom.xml, it is needed for Maven to f
     ...
 </repositories>
 ```
-Now that Maven can get any depedency from Njay, you must add menu-framework do your dependencies list.
-Please check that the `<version>1.0.9</version>` is at the latest version of Njay to ensure you have all the latest bug fixes and features.
 ```xml
 <dependencies>
     ...
