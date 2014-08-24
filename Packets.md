@@ -29,4 +29,4 @@ class NewPacket extends Packet{
 }
 ```
 
-***Remember to read and write in the same order!***
+*Remember to read and write in the same order!*
