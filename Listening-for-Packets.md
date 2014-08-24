@@ -1,4 +1,4 @@
-ServerInterconnect uses my (Event Framework)[https://github.com/gcflames5/CustomEvents] to handle its events. When a packet is received, a ```PacketRecievedEvent``` will be called.
+ServerInterconnect uses my [Event Framework](https://github.com/gcflames5/CustomEvents) to handle its events. When a packet is received, a ```PacketRecievedEvent``` will be called.
 
 To listen for a packet, we must first create a event handler:
 
