@@ -41,8 +41,7 @@ public class JsonMessagePacket extends JsonPacket {
 
     private String message;
 
-    public JsonMessagePacket() {
-    }
+    public JsonMessagePacket() {}
 
     public JsonMessagePacket(String message) {
         this.message = message;
@@ -51,7 +50,6 @@ public class JsonMessagePacket extends JsonPacket {
     public String getMessage() {
         return this.message;
     }
-
 }
-
 ```
+The JSON packet handles all the serialization for you so you don't have to worry about it!
