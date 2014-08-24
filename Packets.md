@@ -31,4 +31,27 @@ class NewPacket extends Packet{
 
 *Remember to read and write in the same order!*
 
-**Creating a ```JsonPacket```**
+**Creating a JSON packet**
+
+JSON Packet Requirements:
+- A default constructor that is public and takes no args
+
+```java
+public class JsonMessagePacket extends JsonPacket {
+
+    private String message;
+
+    public JsonMessagePacket() {
+    }
+
+    public JsonMessagePacket(String message) {
+        this.message = message;
+    }
+
+    public String getMessage() {
+        return this.message;
+    }
+
+}
+
+```
