@@ -46,5 +46,5 @@ otherwise, you can create your own.
 Now we can create our ```AuthenticatedTcpServerManager```. The ```AuthenticatedTcpServerManager``` contructor takes a ```ServerSocket```, instance of your ```Authenticator```, the class of your ```AuthenticationPacket``` and a boolean (true = start listening, false = wait for ```startConnManager()``` call)
 
 ```java
-AuthenticatedTcpServerManager serverManager = new AuthenticatedTcpServerManager(serverSocket, new UserAuthenticator(), UserAuthenticationPacket.class,  true);
+AuthenticatedTcpServerManager serverManager = new AuthenticatedTcpServerManager(serverSocket, new UserAuthenticator(), UserAuthenticationPacket.class, true);
 ```
