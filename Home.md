@@ -33,7 +33,7 @@ Please check that the `<version>1.0.9</version>` is at the latest version of Nja
 ```
 If you're using an IDE, you may need to reimport your Maven dependencies in order for your IDE to detect the changes in your pom.xml. 
 
-You must call this method before any packet IO can begin:
+**You must call this method before any packet IO can begin:**
 
 ```java
 ServerInterconnect.registerCorePackets();
