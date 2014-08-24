@@ -14,12 +14,14 @@ public void onPacketRecieve(PacketRecievedEvent e){
 Then, place that event handler inside of a ```Listener```:
 ```java
 public class MessagePacketListener implements Listener{
+
     @EventHandler
     public void onPacketRecieve(PacketRecievedEvent e){
         Packet recievedPacket = e.getPacket():
         Connection connection = e.getConnection();
         //Handle packet (check if it is an instanceof the desired packet type and handle accordingly)
     }
+
 }
 ```
 
