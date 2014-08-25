@@ -32,12 +32,12 @@ public class NewPacket extends Packet{
 
     @Override
     public void readPacketContent(DataInputStream input) throws IOException {
-        testString = Packet.readString(input);
+        testString = PacketUtils.readString(input);
     }
 
     @Override
     public void writePacketContent(DataOutputStream output) throws IOException {
-        Packet.writeString(testString, output);     
+        PacketUtils.writeString(testString, output);     
     }
 }
 ```
