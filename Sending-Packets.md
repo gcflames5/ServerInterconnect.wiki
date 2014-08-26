@@ -22,5 +22,20 @@ manager.sendPacketSafely(myPacket);
 /*    OR     */
 manager.getConnection().sendPacket(myPacket); //force send even if not authenticated (may be rejected)
 ```
+**Authenticated Server:** exactly the same as ```TcpServerManager``` *(see above)*
 
+**Mesh Network (Unauthenticated):** When sending a packet in a mesh network, that packet is sent to *all* connected entities. (If you do not desire this functionality consider a different network structure) To send a packet in a mesh, call ```broadcast()``` on the mesh's ``MeshServerManager```:
 
+```java
+Mesh mesh; //see wiki for "Mesh Network" tutorial
+mesh.getManager().broadcast(myPacket);
+```
+
+**Authenticated Mesh Network:** Like a unauthenticated mesh, all packets are sent to all entities. Similar to ```AuthenticatedTcpManager```, the ```AuthenticatedMesh``` class contains a ```sendPacketSafely(Packet p)``` method that will only send packets after authorization.
+
+```java
+AuthenticatedMesh mesh; //see wiki for "Authenticated Mesh" tutorial
+mesh.sendPacketSafely(myPacket); //Broadcast to all entities
+/*    OR     */
+mesh.getServerManager().getConnections().get(0).sendPacket(myPacket); //force send even if not authenticated (may be rejected)
+```
