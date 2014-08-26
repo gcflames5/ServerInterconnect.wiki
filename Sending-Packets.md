@@ -19,7 +19,7 @@ Authenticated Client: similar to TcpClientManager, but ```AuthenticatedTcpClient
 ```java
 AuthenticatedTcpClientManager manager; //see wiki for "Authenticated Client" tutorial
 manager.sendPacketSafely(myPacket);
-/*    OR    */
+/*    OR     */
 manager.getConnection().sendPacket(myPacket); //force send even if not authenticated (may be rejected)
 ```
 
