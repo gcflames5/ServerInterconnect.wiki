@@ -9,7 +9,7 @@
 [Authenticated Server](https://github.com/gcflames5/ServerInterconnect/wiki/Authenticated-Server)
 
 **Mesh**<br>
-[Mesh Network](https://github.com/gcflames5/ServerInterconnect/wiki/Mesh-Network)
+[Mesh Network](https://github.com/gcflames5/ServerInterconnect/wiki/Mesh-Network)<br>
 [Authenticated Mesh](https://github.com/gcflames5/ServerInterconnect/wiki/Authenticated-Mesh-Network)
 
 **Packets**<br>
