@@ -34,3 +34,11 @@ public class UserAuthenticator implements Authenticator {
 
 }
 ```
+
+Now we can make the ```AuthenticatedMesh```. It needs an instance of an ```Authenticator```, an instance of ```AuthenticationPacket```, a port, a list of IPs that are in the mesh:
+
+```java
+AuthenticatedMesh mesh = new AuthenticatedMesh(new UserAuthenticator(), new UserAuthenticationPacket("Username", "Password"), 1337, ip);
+mesh.intialize();
+```
+
