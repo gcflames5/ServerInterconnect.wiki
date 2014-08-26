@@ -39,6 +39,7 @@ Now we can make the ```AuthenticatedMesh```. It needs an instance of an ```Authe
 
 ```java
 AuthenticatedMesh mesh = new AuthenticatedMesh(new UserAuthenticator(), new UserAuthenticationPacket("Username", "Password"), 1337, ip);
-mesh.intialize();
+try { manager.initialize(); } 
+catch (IOException e) { /* handle exception */ }
 ```
 
