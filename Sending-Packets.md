@@ -12,7 +12,7 @@ Basic Server (Unauthenticated): loop through connections, get deisred one, and c
 ```java
 TcpServerManager manager; //see wiki for "Basic Server" tutorial
 manager.getConnections().get(0).sendPacket(myPacket);
-``
+```
 
 Authenticated Client: similar to TcpClientManager, but ```AuthenticatedTcpClientManager``` has a method ```sendPacketSafely(Packet p)``` that will only send the packet once authentication has completed, additionally, you can still call ```getConnection()``` and send packets regardless of authentication:
 
