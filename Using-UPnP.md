@@ -4,7 +4,7 @@ To begin the port forwarding process, first create an instance of ```UPNPManager
 
 ```java
 int port = 1337;
-UPNPManager upnpManager = new UPNPManager(1337);
+UPNPManager upnpManager = new UPNPManager(port);
 ```
 
 Then call the ```discover()``` and ```map()``` methods:
