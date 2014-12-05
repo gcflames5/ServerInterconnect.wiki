@@ -9,7 +9,7 @@ If you don't care about your packets being encrypted, you can simply pass in a r
 int port = 1337; 
 
  //Next create a ServerSocket on that port
-ServerSocket socket = ServerSocket(port);
+ServerSocket socket = new ServerSocket(port);
 
 //Create a new Server Manager with the socket and start listening
 TcpServerManager manager = new TcpServerManager(socket);
