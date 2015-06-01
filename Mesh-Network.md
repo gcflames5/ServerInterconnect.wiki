@@ -1,4 +1,4 @@
-ServerInterconnect supports a "plug 'n play" style mesh network configuration. In a ```Mesh```, there is no defined server as every connected entity is directly connected to every other entity. Data is sent to *everyone* not just to a server, therefore no information pertaining to an individual entity should be transmitted using this method. *An authenticated mesh network will be added shortly*
+ServerInterconnect supports a "plug 'n play" style mesh network configuration. In a ```Mesh```, there is no defined server as every connected entity is directly connected to every other entity. Data is sent to *everyone* not just to a server, therefore no information pertaining to an individual entity should be transmitted using this method. An authenticated mesh network is also available.
 
 Mesh networks, by nature, can automatically be rebuilt quickly after a network failure, and since there is no defined host, entities can join and leave without consequence.
 
